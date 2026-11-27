@@ -5,6 +5,8 @@ import { fileURLToPath } from "node:url";
 // Exactly one word, 1-24 characters: the word my ex would use to describe me.
 // "Unavailable" was the safe complaint-word; "forgettable" is the sharper
 // self-own — it stings because it is true, and it needs no explanation.
+// Why it wins: the cruellest thing an ex can say is not that you were
+// awful, it is that you were not even memorable.
 const ENTRY = "forgettable";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
